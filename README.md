@@ -76,6 +76,7 @@ Javadoc is available [here](https://javadoc.io/doc/net.rr-world/valorant-api-cli
 - New weapon `Warden`
 - New agent `Hush`
 - New player statistic `performance`
+- New season V27
 ### v2.0.0 (2026-05-08)
 - Upgrade to spring-boot version 4.x
 - Now requires Java 21
