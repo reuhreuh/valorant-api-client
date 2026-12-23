@@ -73,6 +73,10 @@ Javadoc is available [here](https://javadoc.io/doc/net.rr-world/valorant-api-cli
 ## Changelog
 ### v2.0.1 (TBD)
 - New map `Summit`
+- New weapon `Warden`
+- New agent `Hush`
+- New player statistics `damage`, `performance`, `tradesAvenger` and `tradesVictim`
+- New season V27
 ### v2.0.0 (2026-05-08)
 - Upgrade to spring-boot version 4.x
 - Now requires Java 21

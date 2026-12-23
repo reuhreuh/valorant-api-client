@@ -20,20 +20,26 @@
             "teamId": "Blue",
             "partyId": "f27649ef-6209-45d3-88f0-54741adc3751",
             "characterId": "f94c3b30-42be-e959-889c-5aa313dba261",
-            "stats": {
-                "score": 5404,
-                "roundsPlayed": 22,
-                "kills": 18,
-                "deaths": 19,
-                "assists": 5,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 14,
-                    "ability1Casts": 29,
-                    "ability2Casts": 17,
-                    "ultimateCasts": 3
-                }
-            },
+			"stats": {
+			    "score": 3949,
+			    "roundsPlayed": 19,
+			    "kills": 14,
+			    "deaths": 14,
+			    "assists": 2,
+			    "damage": 2686,
+			    "tradesAvenger": 2,
+			    "tradesVictim": 1,
+			    "plants": 0,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 248.5663887607153,
+			    "abilityCasts": {
+			        "grenadeCasts": 10,
+			        "ability1Casts": 16,
+			        "ability2Casts": 18,
+			        "ultimateCasts": 1
+			    }
+			},
             "competitiveTier": 15,
             "playerCard": "6b8e3723-4530-74eb-2a67-19b48a45c53c",
             "playerTitle": "ca0895c6-412b-0f14-0fa4-5dafb9b9fb15"
@@ -45,20 +51,26 @@
             "teamId": "Red",
             "partyId": "ecb44f08-1047-4977-86e5-683e336ad5b1",
             "characterId": "add6443a-41bd-e414-f6ad-e58d267f4e95",
-            "stats": {
-                "score": 2391,
-                "roundsPlayed": 22,
-                "kills": 8,
-                "deaths": 17,
-                "assists": 4,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 9,
-                    "ability1Casts": 11,
-                    "ability2Casts": 12,
-                    "ultimateCasts": 2
-                }
-            },
+			"stats": {
+			    "score": 3303,
+			    "roundsPlayed": 19,
+			    "kills": 11,
+			    "deaths": 17,
+			    "assists": 5,
+			    "damage": 2045,
+			    "tradesAvenger": 0,
+			    "tradesVictim": 1,
+			    "plants": 2,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 173.90779181393356,
+			    "abilityCasts": {
+			        "grenadeCasts": 6,
+			        "ability1Casts": 1,
+			        "ability2Casts": 54,
+			        "ultimateCasts": 2
+			    }
+			},
             "competitiveTier": 15,
             "playerCard": "9e337954-41e5-8ea9-dee9-10a1e0101d4a",
             "playerTitle": "9f294ab8-4b0a-4c3f-711c-cb89ca4d3ad5"
@@ -70,20 +82,26 @@
             "teamId": "Red",
             "partyId": "2b2040de-8b28-4436-9dc9-131fce5482f1",
             "characterId": "569fdd95-4d10-43ab-ca70-79becc718b46",
-            "stats": {
-                "score": 5973,
-                "roundsPlayed": 22,
-                "kills": 22,
-                "deaths": 14,
-                "assists": 2,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 11,
-                    "ability1Casts": 10,
-                    "ability2Casts": 10,
-                    "ultimateCasts": 2
-                }
-            },
+			"stats": {
+			    "score": 7359,
+			    "roundsPlayed": 19,
+			    "kills": 27,
+			    "deaths": 10,
+			    "assists": 3,
+			    "damage": 4493,
+			    "tradesAvenger": 2,
+			    "tradesVictim": 2,
+			    "plants": 1,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 488.92930827934146,
+			    "abilityCasts": {
+			        "grenadeCasts": 11,
+			        "ability1Casts": 15,
+			        "ability2Casts": 33,
+			        "ultimateCasts": 5
+			    }
+			},
             "competitiveTier": 15,
             "playerCard": "bb6ae873-43ec-efb4-3ea6-93ac00a82d4e",
             "playerTitle": "42e2f97d-4e69-274c-589c-0fbdeb397df9"
@@ -95,20 +113,26 @@
             "teamId": "Red",
             "partyId": "e4f76485-f15d-4926-a567-d38ac717c4dc",
             "characterId": "6f2a04ca-43e0-be17-7f36-b3908627744d",
-            "stats": {
-                "score": 3758,
-                "roundsPlayed": 22,
-                "kills": 13,
-                "deaths": 16,
-                "assists": 12,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 4,
-                    "ability1Casts": 9,
-                    "ability2Casts": 16,
-                    "ultimateCasts": 3
-                }
-            },
+			"stats": {
+			    "score": 3758,
+			    "roundsPlayed": 19,
+			    "kills": 13,
+			    "deaths": 12,
+			    "assists": 7,
+			    "damage": 2871,
+			    "tradesAvenger": 3,
+			    "tradesVictim": 1,
+			    "plants": 2,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 290.6757678691615,
+			    "abilityCasts": {
+			        "grenadeCasts": 6,
+			        "ability1Casts": 6,
+			        "ability2Casts": 12,
+			        "ultimateCasts": 2
+			    }
+			},
             "competitiveTier": 16,
             "playerCard": "7b240a91-4925-8bb6-7812-60b49543e145",
             "playerTitle": "184e2e0d-4df5-2979-9bb0-93b102cf38fd"
@@ -120,20 +144,26 @@
             "teamId": "Blue",
             "partyId": "c367242c-bc18-4ce2-8c5a-0140404d9de8",
             "characterId": "569fdd95-4d10-43ab-ca70-79becc718b46",
-            "stats": {
-                "score": 3780,
-                "roundsPlayed": 22,
-                "kills": 13,
-                "deaths": 12,
-                "assists": 9,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 15,
-                    "ability1Casts": 13,
-                    "ability2Casts": 15,
-                    "ultimateCasts": 2
-                }
-            },
+			"stats": {
+			    "score": 2044,
+			    "roundsPlayed": 19,
+			    "kills": 8,
+			    "deaths": 12,
+			    "assists": 6,
+			    "damage": 1167,
+			    "tradesAvenger": 3,
+			    "tradesVictim": 3,
+			    "plants": 6,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 151.71150756684622,
+			    "abilityCasts": {
+			        "grenadeCasts": 14,
+			        "ability1Casts": 1,
+			        "ability2Casts": 17,
+			        "ultimateCasts": 2
+			    }
+			},
             "competitiveTier": 15,
             "playerCard": "7a241692-4361-aec4-95cc-c0a700c9f2d9",
             "playerTitle": "5dc79611-42f8-24ad-9f5d-6d8288a7fe9a"
@@ -145,20 +175,26 @@
             "teamId": "Blue",
             "partyId": "820e2320-2f7d-4d77-ac59-e98ca64fd82c",
             "characterId": "22697a3d-45bf-8dd7-4fec-84a9e28c69d7",
-            "stats": {
-                "score": 4909,
-                "roundsPlayed": 22,
-                "kills": 16,
-                "deaths": 15,
-                "assists": 11,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 39,
-                    "ability1Casts": 0,
-                    "ability2Casts": 10,
-                    "ultimateCasts": 1
-                }
-            },
+			"stats": {
+			    "score": 3743,
+			    "roundsPlayed": 19,
+			    "kills": 14,
+			    "deaths": 11,
+			    "assists": 6,
+			    "damage": 2327,
+			    "tradesAvenger": 1,
+			    "tradesVictim": 3,
+			    "plants": 0,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 242.03123332934774,
+			    "abilityCasts": {
+			        "grenadeCasts": 4,
+			        "ability1Casts": 5,
+			        "ability2Casts": 37,
+			        "ultimateCasts": 0
+			    }
+			},
             "competitiveTier": 12,
             "playerCard": "c5e7988c-46ec-7742-f1bf-83bdc20b49d9",
             "playerTitle": "58e5f5db-4b18-cf8a-afa2-b49574b34456"
@@ -170,20 +206,26 @@
             "teamId": "Blue",
             "partyId": "820e2320-2f7d-4d77-ac59-e98ca64fd82c",
             "characterId": "add6443a-41bd-e414-f6ad-e58d267f4e95",
-            "stats": {
-                "score": 7582,
-                "roundsPlayed": 22,
-                "kills": 27,
-                "deaths": 15,
-                "assists": 3,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 10,
-                    "ability1Casts": 7,
-                    "ability2Casts": 23,
-                    "ultimateCasts": 3
-                }
-            },
+			"stats": {
+			    "score": 2829,
+			    "roundsPlayed": 19,
+			    "kills": 9,
+			    "deaths": 16,
+			    "assists": 5,
+			    "damage": 1784,
+			    "tradesAvenger": 2,
+			    "tradesVictim": 1,
+			    "plants": 0,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 151.83751445319467,
+			    "abilityCasts": {
+			        "grenadeCasts": 10,
+			        "ability1Casts": 7,
+			        "ability2Casts": 3,
+			        "ultimateCasts": 2
+			    }
+			},
             "competitiveTier": 16,
             "playerCard": "fc209787-414b-10d0-dcac-04832fc2c654",
             "playerTitle": "3a8f14a7-43e0-5c08-d021-41a5d8b3c983"
@@ -195,20 +237,26 @@
             "teamId": "Blue",
             "partyId": "820e2320-2f7d-4d77-ac59-e98ca64fd82c",
             "characterId": "8e253930-4c05-31dd-1b6c-968525494517",
-            "stats": {
-                "score": 2521,
-                "roundsPlayed": 22,
-                "kills": 9,
-                "deaths": 14,
-                "assists": 1,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 13,
-                    "ability1Casts": 11,
-                    "ability2Casts": 39,
-                    "ultimateCasts": 2
-                }
-            },
+			"stats": {
+			    "score": 2953,
+			    "roundsPlayed": 19,
+			    "kills": 10,
+			    "deaths": 14,
+			    "assists": 4,
+			    "damage": 1876,
+			    "tradesAvenger": 0,
+			    "tradesVictim": 0,
+			    "plants": 1,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 162.25044370806836,
+			    "abilityCasts": {
+			        "grenadeCasts": 17,
+			        "ability1Casts": 6,
+			        "ability2Casts": 12,
+			        "ultimateCasts": 0
+			    }
+			},
             "competitiveTier": 16,
             "playerCard": "546c9535-4671-e7cf-d5f9-1b90e3e2d7e4",
             "playerTitle": "bf097526-4503-6b17-2859-49a67bde66d2"
@@ -220,20 +268,26 @@
             "teamId": "Red",
             "partyId": "2b2040de-8b28-4436-9dc9-131fce5482f1",
             "characterId": "f94c3b30-42be-e959-889c-5aa313dba261",
-            "stats": {
-                "score": 4961,
-                "roundsPlayed": 22,
-                "kills": 15,
-                "deaths": 16,
-                "assists": 3,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 11,
-                    "ability1Casts": 22,
-                    "ability2Casts": 16,
-                    "ultimateCasts": 2
-                }
-            },
+			"stats": {
+			    "score": 3259,
+			    "roundsPlayed": 19,
+			    "kills": 10,
+			    "deaths": 16,
+			    "assists": 6,
+			    "damage": 2436,
+			    "tradesAvenger": 1,
+			    "tradesVictim": 2,
+			    "plants": 1,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 199.33211094417567,
+			    "abilityCasts": {
+			        "grenadeCasts": 23,
+			        "ability1Casts": 6,
+			        "ability2Casts": 15,
+			        "ultimateCasts": 1
+			    }
+			},
             "competitiveTier": 14,
             "playerCard": "e7fc5596-4687-f0c1-1e30-08808669ef07",
             "playerTitle": "c70f542b-4880-c65f-485e-ec8ffd055243"
@@ -245,20 +299,26 @@
             "teamId": "Red",
             "partyId": "8e4c7809-5d77-4aac-b84c-1d93419654ad",
             "characterId": "8e253930-4c05-31dd-1b6c-968525494517",
-            "stats": {
-                "score": 5180,
-                "roundsPlayed": 22,
-                "kills": 17,
-                "deaths": 20,
-                "assists": 3,
-                "playtimeMillis": 2069868,
-                "abilityCasts": {
-                    "grenadeCasts": 10,
-                    "ability1Casts": 4,
-                    "ability2Casts": 33,
-                    "ultimateCasts": 1
-                }
-            },
+			"stats": {
+			    "score": 3737,
+			    "roundsPlayed": 19,
+			    "kills": 13,
+			    "deaths": 9,
+			    "assists": 4,
+			    "damage": 2642,
+			    "tradesAvenger": 0,
+			    "tradesVictim": 0,
+			    "plants": 0,
+			    "defuses": 0,
+			    "playtimeMillis": 1853946,
+			    "performance": 249.17179392468785,
+			    "abilityCasts": {
+			        "grenadeCasts": 37,
+			        "ability1Casts": 18,
+			        "ability2Casts": 13,
+			        "ultimateCasts": 1
+			    }
+			},
             "competitiveTier": 14,
             "playerCard": "48ed2529-4295-c37a-eaa1-15a1c4137abe",
             "playerTitle": "349d430a-445f-c87e-cc8d-38bc2a86213a"
