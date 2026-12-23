@@ -25,6 +25,12 @@ public class Stats {
     private Integer playtimeMillis;
     @JsonProperty("abilityCasts")
     private AbilityCasts abilityCasts;
+    @JsonProperty("damage")
+    private Integer damage;
+    @JsonProperty("tradesAvenger")
+    private Integer tradesAvenger;
+    @JsonProperty("tradesVictim")
+    private Integer tradesVictim;
 
     public Integer getScore() {
         return score;
@@ -86,5 +92,29 @@ public class Stats {
 	}
 	public void setPerformance(Float performance) {
 		this.performance = performance;
+	}
+
+	public Integer getDamage() {
+		return damage;
+	}
+
+	public void setDamage(Integer damage) {
+		this.damage = damage;
+	}
+
+	public Integer getTradesAvenger() {
+		return tradesAvenger;
+	}
+
+	public void setTradesAvenger(Integer tradesAvenger) {
+		this.tradesAvenger = tradesAvenger;
+	}
+
+	public Integer getTradesVictim() {
+		return tradesVictim;
+	}
+
+	public void setTradesVictim(Integer tradesVictim) {
+		this.tradesVictim = tradesVictim;
 	}
 }
